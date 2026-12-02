@@ -1,9 +1,9 @@
 # Docker Desktop Auto-Update
 
-Keeps Docker Desktop current without the update prompt. A scheduled task runs at
-each Windows logon, waits for Docker Desktop to be running, and if an update is
-available applies it quietly with `docker desktop update --quiet`. Docker Desktop
-restarts during the update (about 2–3 minutes).
+Keeps Docker Desktop current without needing the user to trigger updates through the UI.
+A scheduled task runs at each Windows logon, waits for Docker Desktop to be running, and
+if an update is available applies it quietly with `docker desktop update --quiet`.
+Docker Desktop restarts during the update (about 2–3 minutes).
 
 ## Files
 
